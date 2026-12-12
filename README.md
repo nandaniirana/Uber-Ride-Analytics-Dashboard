@@ -90,8 +90,8 @@ The project focuses on transforming operational data into meaningful insights, e
 ```text
 Uber-Ride-Analytics-Dashboard/
 │
-├── Uber_Dashboard.pbix
-└── README.md
+├── README.md
+└── Uber_Dashboard.pbix
 ```
 
 ## Project Focus
